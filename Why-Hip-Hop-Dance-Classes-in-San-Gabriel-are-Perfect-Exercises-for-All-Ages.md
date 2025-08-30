@@ -1,0 +1,3 @@
+If you are searching for fun, effective, and appropriate workouts for all ages, do not look beyond the [hip hop dance classes in San Gabriel](https://poprockacademy.mystrikingly.com/blog/why-hip-hop-dance-classes-in-san-gabriel-are-perfect-exercises-for-all-ages/i/view_as_owner). With advantage to the body, mind, and soul, it is just more than dance - this is a lifestyle that promotes health and joy.
+
+![alt](https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/20825020/274189_136176.jpeg)
