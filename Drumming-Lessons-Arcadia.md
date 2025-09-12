@@ -1,0 +1,3 @@
+PopRock Academy Inc. provides **_[Drumming Lessons Arcadia](https://www.poprockacademy.com/drum-lessons-arcadia)_** to help you master rhythm. Our expert instructors guide all skill levels through techniques in a supportive, fun environment. Perfect for aspiring drummers, our lessons boost confidence and creativity. Enroll in Arcadia to start drumming today! 
+
+![alt](https://www.poprockacademy.com/images/showcases/about-poprock-programs.jpg)
