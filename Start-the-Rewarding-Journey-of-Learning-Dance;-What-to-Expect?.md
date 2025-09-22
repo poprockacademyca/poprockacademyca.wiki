@@ -1,2 +1,3 @@
 From timing to dance form, you should take note of all the details before starting off. Of course, the first day would be hectic, so by understanding the time and location, you can ease jitters. You can check the details in the welcome email. If you are joining **_[Dance Studios in Monterey, CA](https://poprockacademy.wordpress.com/2025/09/10/start-the-rewarding-journey-of-learning-dance-what-to-expect/)_**, the friendly staff will be there to help you.
+
 ![alt](https://www.poprockacademy.com/images/blogs/12670071_954705674615775_1050277600547860219_n.jpg)
