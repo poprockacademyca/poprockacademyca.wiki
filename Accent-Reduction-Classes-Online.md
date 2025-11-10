@@ -1,0 +1,3 @@
+**_[Accent Reduction Classes Online](https://www.poprockacademy.com/programs/accent-reduction-and-diction-speech-classes)_** by PopRock Academy Inc., help students improve clarity, pronunciation, and confidence in spoken English. Our expert instructors provide personalized online training to refine your accent and enhance communication skills for professional and personal success.
+
+![alt](https://www.poprockacademy.com/images/showcases/about-poprock-programs.jpg)
