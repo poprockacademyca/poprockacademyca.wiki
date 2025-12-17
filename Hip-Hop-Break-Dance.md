@@ -1,0 +1,3 @@
+At PopRock Academy Inc., **_[Hip Hop Break Dance](https://www.poprockacademy.com/programs/dance-program/break-dance)_** classes focus on foundational moves, power techniques, footwork, freezes, and freestyle expression. Students build strength, coordination, and creativity while learning authentic street dance culture from professional instructors.
+
+![alt](https://miro.medium.com/v2/resize:fit:720/format:webp/1*i9C0lwY3otxrwmonzwUtTg.jpeg)
